@@ -1,0 +1,12 @@
+{
+  "name": "@tdmg/typescript-config",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "files": [
+    "base.json",
+    "react-library.json",
+    "nextjs.json",
+    "vite.json"
+  ]
+}

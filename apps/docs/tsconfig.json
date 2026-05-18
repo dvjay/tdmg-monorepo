@@ -1,0 +1,4 @@
+{
+  "extends": "@tdmg/typescript-config/vite.json",
+  "include": ["src/**/*", "vite.config.ts"]
+}

@@ -1,0 +1,7 @@
+{
+  "extends": "@tdmg/typescript-config/base.json",
+  "include": ["src/**/*"],
+  "compilerOptions": {
+    "noEmit": true
+  }
+}
