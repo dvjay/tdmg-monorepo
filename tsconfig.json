@@ -1,7 +1,8 @@
 {
   "extends": "@tdmg/typescript-config/base.json",
-  "include": [],
+  "include": ["vitest.config.ts", "vitest.workspace.ts"],
   "references": [
+    { "path": "./apps/clothing-store" },
     { "path": "./apps/docs" },
     { "path": "./apps/tdmgui" },
     { "path": "./packages/ui" },
